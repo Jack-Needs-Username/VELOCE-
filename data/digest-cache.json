@@ -1,7 +1,32 @@
 {
-  "generatedAt": "2026-12-19T17:09:12Z",
+  "generatedAt": "2026-12-20T17:22:04Z",
   "sourceType": "rss-cache",
   "items": [
+    {
+      "id": "motor1-www-motor1-com-news-819363-bmw-740i-b58-engine-teardown",
+      "source": "Motor1",
+      "sourceUrl": "https://www.motor1.com/news/819363/bmw-740i-b58-engine-teardown/",
+      "headline": "This BMW Engine Looked Perfect. Then A Mechanic Found The Problem",
+      "author": "",
+      "publishedAt": "2026-12-20T17:00:00+00:00",
+      "fetchedAt": "2026-12-20T17:22:04Z",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/NG6mp9/s3/bmw-b58-3.0-liter-turbo-engine-teardown.jpg",
+      "excerpt": "A low-mileage 2019 BMW 740i B58 engine shows unusual cylinder wall pitting, leaving its replacement reason frustratingly unclear.",
+      "fullTextAvailable": false,
+      "relatedVehicleIds": [
+
+      ],
+      "detectedMakes": [
+
+      ],
+      "detectedModels": [
+
+      ],
+      "tags": [
+        "News"
+      ],
+      "rawText": "This BMW Engine Looked Perfect. Then A Mechanic Found The Problem A low-mileage 2019 BMW 740i B58 engine shows unusual cylinder wall pitting, leaving its replacement reason frustratingly unclear. News"
+    },
     {
       "id": "motor1-www-motor1-com-news-819388-ford-mustang-collection-video",
       "source": "Motor1",
@@ -9,7 +34,7 @@
       "headline": "This Man Has An Incredible Ford Mustang Collection. Here's What's Inside",
       "author": "",
       "publishedAt": "2026-12-19T17:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/2N9mWz/s3/ford-mustang-collection.jpg",
       "excerpt": "A video tour shows everything from rare Saleens to a one-of-two Fox-body prototype.",
       "fullTextAvailable": false,
@@ -34,7 +59,7 @@
       "headline": "The 5 Most Thrilling Car Chases In Movie History",
       "author": "",
       "publishedAt": "2026-12-19T14:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/BRo44/s3/screenshots-baby-driver.jpg",
       "excerpt": "From Steve McQueen's iconic Mustang to Mad Max's desert mayhem, these five movie car chases deliver unforgettable automotive action.",
       "fullTextAvailable": false,
@@ -59,9 +84,9 @@
       "headline": "Bugatti Found A Clever Way To Hide The Tourbillon's Entire Sound System",
       "author": "",
       "publishedAt": "2026-12-18T20:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/YAbeZW/s3/bugatti-tourbillon-sound.jpg",
-      "excerpt": "With invisible speakers, nearly 600 microphones, and a keen sense for acoustics, Bugatti developed the sound sound of its new hypercar.",
+      "excerpt": "With invisible speakers and nearly 600 microphones, Bugatti developed a special sound system for its new hypercar.",
       "fullTextAvailable": false,
       "relatedVehicleIds": [
 
@@ -75,7 +100,7 @@
       "tags": [
         "News"
       ],
-      "rawText": "Bugatti Found A Clever Way To Hide The Tourbillon's Entire Sound System With invisible speakers, nearly 600 microphones, and a keen sense for acoustics, Bugatti developed the sound sound of its new hypercar. News"
+      "rawText": "Bugatti Found A Clever Way To Hide The Tourbillon's Entire Sound System With invisible speakers and nearly 600 microphones, Bugatti developed a special sound system for its new hypercar. News"
     },
     {
       "id": "motor1-www-motor1-com-news-819174-three-vehicles-zero-stars-ancap-crash-test",
@@ -84,7 +109,7 @@
       "headline": "Watch Two Trucks And An SUV Fail Crash Tests",
       "author": "",
       "publishedAt": "2026-12-18T18:39:47+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/nA8vwk/s3/foton-tunland-gets-zero-star-rating-in-ancap-crash-test.jpg",
       "excerpt": "The KGM Musso EV, Foton Tunland V9, and GAC Emzoom failed to earn any stars in the latest ANCAP crash tests.",
       "fullTextAvailable": false,
@@ -109,7 +134,7 @@
       "headline": "Volvo's European Factory Will Soon Build Cars From Other Brands  ",
       "author": "",
       "publishedAt": "2026-12-18T18:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/6ZO3kk/s3/volvo-ghent-production.jpg",
       "excerpt": "A new partnership with Geely will help Volvo develop a high-volume car while giving other brands access to its Belgian factory. ",
       "fullTextAvailable": false,
@@ -134,7 +159,7 @@
       "headline": "Rimac Has Built Its Last Nevera. And There's No Successor Planned ",
       "author": "",
       "publishedAt": "2026-12-18T15:55:30+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/9mWJ0g/s3/rimac-nevera-production-ends.jpg",
       "excerpt": "The Nevera put Rimac on the map, but the company's future extends well beyond electric hypercars. ",
       "fullTextAvailable": false,
@@ -159,7 +184,7 @@
       "headline": "Nissan Just Killed The Cheapest Leaf",
       "author": "",
       "publishedAt": "2026-12-18T08:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/YAbeVy/s3/2027-nissan-leaf.jpg",
       "excerpt": "SV+ now opens the 2027 Nissan Leaf lineup at $36,765 including destination, trading lower range and fewer standard features for faster charging hardware.",
       "fullTextAvailable": false,
@@ -184,7 +209,7 @@
       "headline": "Odometer Tampering Is A $6 Billion Problem For American Drivers",
       "author": "",
       "publishedAt": "2026-12-18T13:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/rprrY/s3/vw-group-computer-active-info-display-odometer-speedometer.jpg",
       "excerpt": "Carfax data shows about 2.5 million US vehicles with suspected rollbacks, with buyers losing roughly $2,500 when the truth surfaces.",
       "fullTextAvailable": false,
@@ -209,7 +234,7 @@
       "headline": "Nissan Boss Explains Why The New Skyline Matters More Than Its Sales Figures",
       "author": "",
       "publishedAt": "2026-12-18T12:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/lE40Ng/s3/nissan-skyline-live-photos-tokyo-debut.jpg",
       "excerpt": "The sports sedan isn't about chasing big sales numbers, but could still pay off in more ways than one.",
       "fullTextAvailable": false,
@@ -234,7 +259,7 @@
       "headline": "Renault Turns The New Clio Into A Rally-Bred Pocket Rocket",
       "author": "",
       "publishedAt": "2026-12-18T12:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/AkOr6O/s3/2027-renault-clio-rally5.jpg",
       "excerpt": "The front-wheel-drive hatchback packs 190 horsepower, a five-speed sequential gearbox, and rally-ready hardware.",
       "fullTextAvailable": false,
@@ -259,7 +284,7 @@
       "headline": "This Carbon Fiber Lotus Esprit Is Now Entering Production",
       "author": "",
       "publishedAt": "2026-12-18T11:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/ko8MPP/s3/encor-series-1-lotus-esprit-v8-restomod.jpg",
       "excerpt": "The Encor Series 1 uses a Lotus Esprit V8 donor, a carbon-fiber body, and individual design sessions to shape each commissioned build.",
       "fullTextAvailable": false,
@@ -284,7 +309,7 @@
       "headline": "Someone Is Building The BMW M3 GTR BMW Never Made",
       "author": "",
       "publishedAt": "2026-12-18T11:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/YAbeyv/s3/petroyle-p3r-bmw-m3-gtr-tribute-teaser.jpg",
       "excerpt": "Petroyle targets a 500 bhp S65 V8 and 1,200 kg curb weight for the P3R, built as a modern GT with GTR-era character.",
       "fullTextAvailable": false,
@@ -309,7 +334,7 @@
       "headline": "Maserati Honors The Birdcage Race Car With Special GT2 Duo",
       "author": "",
       "publishedAt": "2026-12-18T10:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/bgOvyw/s3/maserati-gt2-and-gt2-stradale-with-birdcage-livery.jpg",
       "excerpt": "The special liveries celebrate the Tipo 61 and round off a Maserati trilogy marking the brand's centenary.",
       "fullTextAvailable": false,
@@ -334,7 +359,7 @@
       "headline": "Spyker Has Sold Its First Car For Cryptocurrency",
       "author": "",
       "publishedAt": "2026-12-18T10:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/NG6mvG/s3/spyker-c8-preliator-xxv.jpg",
       "excerpt": "Whitely’s system supports more than 300 cryptocurrencies, letting Spyker C8 Preliator XXV buyers pay with digital assets instead of traditional bank transfers.",
       "fullTextAvailable": false,
@@ -359,7 +384,7 @@
       "headline": "Scout's Electric Trucks Could Have A Backup Plan For A Dead Battery",
       "author": "",
       "publishedAt": "2026-12-18T09:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/VzgrWG/s3/scout-terra-electric-pickup-truck.jpg",
       "excerpt": "Extended-range Scout Terra and Traveler concepts use pulsed regenerative braking and an e-burn mode to manage engine restarts and extra electricity.",
       "fullTextAvailable": false,
@@ -384,7 +409,7 @@
       "headline": "Nissan Is Bringing A Flashy Z And A Nismo-Accessorized Skyline To Tokyo Auto Salon",
       "author": "",
       "publishedAt": "2026-12-18T09:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/nA8vVx/s3/nissan-z-for-2027-tokyo-auto-salon.jpg",
       "excerpt": "The retro-inspired Fairlady Z will share the spotlight with the new Skyline featuring Nismo bits.",
       "fullTextAvailable": false,
@@ -409,7 +434,7 @@
       "headline": "Electric BMW M3 Ditches Camo In New Teaser Ahead Of January Debut",
       "author": "",
       "publishedAt": "2026-12-18T08:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/2N9mqK/s3/electric-bmw-m3-monza-red-teaser.jpg",
       "excerpt": "BMW’s ZA0 sedan keeps key M Concept Neue Klasse cues, from track light graphics to a new spoiler and possible Monza Red paint.",
       "fullTextAvailable": false,
@@ -434,7 +459,7 @@
       "headline": "Hyundai N Is Making A Rear-Wheel-Drive Race Car",
       "author": "",
       "publishedAt": "2026-12-18T07:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/ko8MVn/s3/hyundai-n-rear-wheel-drive-race-car-teaser.jpg",
       "excerpt": "Hyundai N's new customer race car gets a front-engine, RWD layout, though a street-legal version remains unconfirmed.",
       "fullTextAvailable": false,
@@ -459,7 +484,7 @@
       "headline": "Congress Approves Ban On Chinese Cars, Awaiting Trump's Final Approval",
       "author": "",
       "publishedAt": "2026-12-18T07:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/AkOKyV/s3/byd-celebrates-13-millionth-new-energy-vehicle.jpg",
       "excerpt": "Connected Vehicle Security Act rules hit software in 2027 and most hardware by 2030, reshaping how automakers source connected components.",
       "fullTextAvailable": false,
@@ -478,15 +503,15 @@
       "rawText": "Congress Approves Ban On Chinese Cars, Awaiting Trump's Final Approval Connected Vehicle Security Act rules hit software in 2027 and most hardware by 2030, reshaping how automakers source connected components. News"
     },
     {
-      "id": "motor1-www-motor1-com-news-819256-range-rover-v12-coupe-restomod",
-      "source": "Motor1",
-      "sourceUrl": "https://www.motor1.com/news/819256/range-rover-v12-coupe-restomod/",
-      "headline": "This Range Rover Restomod Packs A V12 And A Manual",
+      "id": "motor1-all-articles-www-motor1-com-features-819369-the-worlds-longest-car-american-dream",
+      "source": "Motor1 All Articles",
+      "sourceUrl": "https://www.motor1.com/features/819369/the-worlds-longest-car-american-dream/",
+      "headline": "The World's Longest Car Is Absolutely Ridiculous",
       "author": "",
-      "publishedAt": "2026-12-17T20:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/zx0GKb/s3/range-rover-v12-coupe-by-vinile.jpg",
-      "excerpt": "The Range Rover Classic becomes a V12 coupe with 442 horsepower, a manual transmission, and completely redesigned suspension.",
+      "publishedAt": "2026-12-20T14:00:00+00:00",
+      "fetchedAt": "2026-12-20T17:22:04Z",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/Mk6ABY/s3/world-s-longest-car.jpg",
+      "excerpt": "Meet the 100-foot American Dream, a ridiculous Cadillac limousine with 26 wheels, two V8 engines, a swimming pool and a helipad.",
       "fullTextAvailable": false,
       "relatedVehicleIds": [
 
@@ -498,9 +523,36 @@
 
       ],
       "tags": [
-        "News"
+        "News",
+        "Long Reads"
       ],
-      "rawText": "This Range Rover Restomod Packs A V12 And A Manual The Range Rover Classic becomes a V12 coupe with 442 horsepower, a manual transmission, and completely redesigned suspension. News"
+      "rawText": "The World's Longest Car Is Absolutely Ridiculous Meet the 100-foot American Dream, a ridiculous Cadillac limousine with 26 wheels, two V8 engines, a swimming pool and a helipad. News Long Reads"
+    },
+    {
+      "id": "motor1-all-articles-www-motor1-com-features-819165-why-car-dealerships-negotiate-monthly-payments-instead-of-price",
+      "source": "Motor1 All Articles",
+      "sourceUrl": "https://www.motor1.com/features/819165/why-car-dealerships-negotiate-monthly-payments-instead-of-price/",
+      "headline": "Never Tell A Car Dealer How Much You Want To Pay Per Month",
+      "author": "",
+      "publishedAt": "2026-12-20T12:00:00+00:00",
+      "fetchedAt": "2026-12-20T17:22:04Z",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/qkk7vg/s3/dealership-showroom.jpg",
+      "excerpt": "Dealers love talking monthly payments because it can hide the real cost of a car. Here's how to avoid their expensive trap.",
+      "fullTextAvailable": false,
+      "relatedVehicleIds": [
+
+      ],
+      "detectedMakes": [
+
+      ],
+      "detectedModels": [
+
+      ],
+      "tags": [
+        "News",
+        "Long Reads"
+      ],
+      "rawText": "Never Tell A Car Dealer How Much You Want To Pay Per Month Dealers love talking monthly payments because it can hide the real cost of a car. Here's how to avoid their expensive trap. News Long Reads"
     },
     {
       "id": "motor1-all-articles-www-motor1-com-features-818854-why-a-dealer-might-offer-you-more-than-your-car-is-worth",
@@ -509,7 +561,7 @@
       "headline": "Why A Dealer Might Offer You More Than Your Car Is Worth",
       "author": "",
       "publishedAt": "2026-12-19T12:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/koW06n/s3/kia-dealership.jpg",
       "excerpt": "That might sound too good to be true, but here's why it could be a clever business move—not for you, but for the dealer.",
       "fullTextAvailable": false,
@@ -535,7 +587,7 @@
       "headline": "I Drove Honda's Most Popular Kei Car In Japan—America Is Missing Out",
       "author": "",
       "publishedAt": "2026-12-18T17:10:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/pb8ZVJ/s3/2027-honda-n-box-review.jpg",
       "excerpt": "The Honda N-Box has dominated Japan for years, and after spending a few days behind the wheel, it's easy to see why.",
       "fullTextAvailable": false,
@@ -561,7 +613,7 @@
       "headline": "Those Weird Roof Scoops On Supercars Can Actually Make Them Faster",
       "author": "",
       "publishedAt": "2026-12-18T15:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/E6X7rR/s3/mclaren-600lt-roof-scoop.jpg",
       "excerpt": "Roof scoops aren't just for show. Here's why some supercars need them to feed their engines, cool components, and manage airflow.",
       "fullTextAvailable": false,
@@ -587,7 +639,7 @@
       "headline": "Ford Has 8 New Models Coming In 2027. Here's All Of Them",
       "author": "",
       "publishedAt": "2026-12-18T14:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://cdn.motor1.com/images/mgl/8AZpX3/s3/ford-30-000-electric-truck.jpg",
       "excerpt": "From an affordable electric pickup to a new Mustang Cobra, here's what's coming to Ford showrooms in 2027.",
       "fullTextAvailable": false,
@@ -607,13 +659,63 @@
       "rawText": "Ford Has 8 New Models Coming In 2027. Here's All Of Them From an affordable electric pickup to a new Mustang Cobra, here's what's coming to Ford showrooms in 2027. News Long Reads"
     },
     {
+      "id": "car-and-driver-www-caranddriver-com-news-a74653343-best-looking-fun-affordable-cars-build-price-spec",
+      "source": "Car and Driver",
+      "sourceUrl": "https://www.caranddriver.com/news/a74653343/best-looking-fun-affordable-cars-build-price-spec/",
+      "headline": "How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable",
+      "author": "",
+      "publishedAt": "2026-12-20T16:00:00+00:00",
+      "fetchedAt": "2026-12-20T17:22:04Z",
+      "imageUrl": "",
+      "excerpt": "We chose the new vehicles that tug at our heartstrings—even with a price cap of $50K—and then configured them exactly to our liking.",
+      "fullTextAvailable": false,
+      "relatedVehicleIds": [
+
+      ],
+      "detectedMakes": [
+
+      ],
+      "detectedModels": [
+
+      ],
+      "tags": [
+        "News"
+      ],
+      "rawText": "How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable We chose the new vehicles that tug at our heartstrings—even with a price cap of $50K—and then configured them exactly to our liking. News"
+    },
+    {
+      "id": "car-and-driver-www-caranddriver-com-news-a74743048-1991-chrysler-spirit-bring-a-trailer-auction",
+      "source": "Car and Driver",
+      "sourceUrl": "https://www.caranddriver.com/news/a74743048/1991-chrysler-spirit-bring-a-trailer-auction/",
+      "headline": "This K-Car Was a South-of-the-Border Special",
+      "author": "",
+      "publishedAt": "2026-12-20T16:00:00+00:00",
+      "fetchedAt": "2026-12-20T17:22:04Z",
+      "imageUrl": "",
+      "excerpt": "K-car derivatives were ubiquitous in America, but we’ve never seen one quite like this Chrysler on Bring a Trailer.",
+      "fullTextAvailable": false,
+      "relatedVehicleIds": [
+
+      ],
+      "detectedMakes": [
+
+      ],
+      "detectedModels": [
+
+      ],
+      "tags": [
+        "News"
+      ],
+      "rawText": "This K-Car Was a South-of-the-Border Special K-car derivatives were ubiquitous in America, but we’ve never seen one quite like this Chrysler on Bring a Trailer. News"
+    },
+    {
       "id": "car-and-driver-www-caranddriver-com-news-a74700200-top-researched-used-vehicles-2026-car-and-driver",
       "source": "Car and Driver",
       "sourceUrl": "https://www.caranddriver.com/news/a74700200/top-researched-used-vehicles-2026-car-and-driver/",
       "headline": "Here Are the 10 Most Popular Used Vehicles on Our Website in 2026",
       "author": "",
       "publishedAt": "2026-12-19T16:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Countless pre-owned vehicle shoppers used our buyer’s guide pages to research their next wheels, and these are the most popular searches.",
       "fullTextAvailable": false,
@@ -638,7 +740,7 @@
       "headline": "This AMC Javelin AMX Makes a Mustang Seem Normcore",
       "author": "",
       "publishedAt": "2026-12-19T16:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "The alternative pony car is for sale on Bring a Trailer.",
       "fullTextAvailable": false,
@@ -663,7 +765,7 @@
       "headline": "Here Are the 10 Most Popular New Vehicles on Our Website in 2026",
       "author": "",
       "publishedAt": "2026-12-19T14:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Millions of readers found their new car using our online buyer’s guide this year, and these are the most researched ones.",
       "fullTextAvailable": false,
@@ -688,7 +790,7 @@
       "headline": "Genesis Is Considering Multiple Engines for the Magma GT, Including a Racing-Derived V-8",
       "author": "",
       "publishedAt": "2026-12-18T21:46:19+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Boss Luc Donckerwolke says the WEC-proven V-8 is his “preference” of many options being considered for the halo car.",
       "fullTextAvailable": false,
@@ -713,7 +815,7 @@
       "headline": "Volvo Is Selling Two Plants to Parent Company Geely to Cut Costs",
       "author": "",
       "publishedAt": "2026-12-18T20:49:48+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Volvo will sell its Chengdu, China, plant, as well as a 75 percent stake in its Ghent, Belgium, plant, to its parent company in exchange for about $581 million.",
       "fullTextAvailable": false,
@@ -738,7 +840,7 @@
       "headline": "Red-Nosed Rivians Spread Holiday Cheer in Festive Winter Update",
       "author": "",
       "publishedAt": "2026-12-18T19:33:25+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "‘Tis the season for Rivian’s holiday-themed update, which includes festive lighting and graphics, along with some new features to help winter feel less bleak.",
       "fullTextAvailable": false,
@@ -763,7 +865,7 @@
       "headline": "Hyundai Is Going Racing with a Front-Engine, Rear-Drive Sports Car",
       "author": "",
       "publishedAt": "2026-12-18T17:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Hyundai announced a new race car for customer GT racing, and we think it could lead to a road-going sports car that borrows styling cues from the N Vision 74.",
       "fullTextAvailable": false,
@@ -788,7 +890,7 @@
       "headline": "BMW Axes the 230i, Making Entry Into BMW’s Coupe Lineup More Expensive",
       "author": "",
       "publishedAt": "2026-12-18T16:33:59+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "With the entry 2-series dead, getting into the coupe will cost $11,400 more in 2027 than it did in 2026.",
       "fullTextAvailable": false,
@@ -813,7 +915,7 @@
       "headline": "2027 Hyundai Ioniq 9 Black Ink Edition Is a Stealthy Electric Family SUV",
       "author": "",
       "publishedAt": "2026-12-18T16:00:10+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "The new Performance Calligraphy Black Ink Edition vaults to the top of Hyundai's three-row EV SUV lineup.",
       "fullTextAvailable": false,
@@ -838,7 +940,7 @@
       "headline": "We Test How Much Better the Lifted 2027 Honda Passport TrailSport Flexes",
       "author": "",
       "publishedAt": "2026-12-18T14:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Our RTI ramp measures the benefits of the Passport TrailSport’s suspension updates, mainly its added ground clearance.",
       "fullTextAvailable": false,
@@ -863,7 +965,7 @@
       "headline": "A 1582-HP Chinese Car Is Now the Fastest EV to Lap the ’Ring",
       "author": "",
       "publishedAt": "2026-12-17T23:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "The track-focused Denza Z Racing beat the Porsche Taycan Turbo GT Manthey’s time by nearly five seconds.",
       "fullTextAvailable": false,
@@ -888,7 +990,7 @@
       "headline": "Congress Passes Ban Keeping Chinese Cars Out of the U.S. Until at Least 2042",
       "author": "",
       "publishedAt": "2026-12-17T21:56:09+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "A revised Connected Vehicles Security Act passed the House and Senate and just requires the president’s approval to become law.",
       "fullTextAvailable": false,
@@ -913,7 +1015,7 @@
       "headline": "Audi Confirms a Scout-Based, Off-Road SUV Will Be Built in the U.S.",
       "author": "",
       "publishedAt": "2026-12-17T19:06:01+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "The luxury off-road SUV will be built at Scout’s South Carolina plant, and it could be the first Audi built in America.",
       "fullTextAvailable": false,
@@ -938,7 +1040,7 @@
       "headline": "Lucid Recalls Basically Every Air Ever Sold over Airbag Issue",
       "author": "",
       "publishedAt": "2026-12-17T18:09:42+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Passenger airbags built out of specification could increase the risk of an injury in a crash.",
       "fullTextAvailable": false,
@@ -963,7 +1065,7 @@
       "headline": "Toyota Could Knock GM off the Top of the U.S. Auto Sales Charts",
       "author": "",
       "publishedAt": "2026-12-17T17:06:55+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "General Motors still leads for 2026, but Toyota is closing fast as analysts forecast a nearly flat 2027 market.",
       "fullTextAvailable": false,
@@ -988,7 +1090,7 @@
       "headline": "2027 Nissan Leaf Loses Base Model, and That Brings a Big Price Hike",
       "author": "",
       "publishedAt": "2026-12-17T16:05:52+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "The cancelled S+ base model was the cost and driving-range leader, so the Leaf now starts $5200 higher and no longer offers over 300 miles of range.",
       "fullTextAvailable": false,
@@ -1013,7 +1115,7 @@
       "headline": "Scout Has Ideas to Keep Extended-Range EVs Going After Battery Failure",
       "author": "",
       "publishedAt": "2026-12-16T23:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Two patents describe ways to keep a series-hybrid range-extended EV operating without a functioning high-voltage battery.",
       "fullTextAvailable": false,
@@ -1038,7 +1140,7 @@
       "headline": "The Microverdi Shrinks the SUV Form Factor into an Adorable EV",
       "author": "",
       "publishedAt": "2026-12-16T22:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Micro—maker of the Isetta-inspired Microlino—is back with its second model, which is influenced by the 1976 Monteverdi Safari. ",
       "fullTextAvailable": false,
@@ -1063,7 +1165,7 @@
       "headline": "Rivian’s D2 Is an R2 Designed for Driverless Uber Rides",
       "author": "",
       "publishedAt": "2026-12-16T21:30:33+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "It’s got doors that close automatically, a lidar sensor on the roof, and side screens that let you know which car is there to pick you up.",
       "fullTextAvailable": false,
@@ -1088,7 +1190,7 @@
       "headline": "BMW Group Taps Maximilian Missoni to Replace Adrian van Hooydonk",
       "author": "",
       "publishedAt": "2026-12-16T20:40:33+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "Missoni and van Hooydonk recently unveiled the Vision BMW Alpina concept together, offering a glimpse of the firm’s future design direction.",
       "fullTextAvailable": false,
@@ -1113,7 +1215,7 @@
       "headline": "Toyota Recalls 122K Hybrid Tundra and Sequoia Models over Engine Debris",
       "author": "",
       "publishedAt": "2026-12-16T16:46:12+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "A second recall affects roughly 25,000 hybrid Tundra and Sequoia models whose camshafts could snap while driving.",
       "fullTextAvailable": false,
@@ -1138,7 +1240,7 @@
       "headline": "VW Board Finally Approves New $4 Billion Audi Factory in Georgia",
       "author": "",
       "publishedAt": "2026-12-16T15:36:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "After reports that Audi could leave the U.S. market if the plant wasn’t approved, production is now planned to start in the early 2030s.",
       "fullTextAvailable": false,
@@ -1163,7 +1265,7 @@
       "headline": "‘Gran Turismo’s’ Special PS5 Controller Gets a Tech Inspection",
       "author": "",
       "publishedAt": "2026-12-16T14:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "",
       "excerpt": "From its racing stripes to its emergency cutoff graphics, Sony's $85 limited-edition controller is full of neat details.",
       "fullTextAvailable": false,
@@ -1182,16 +1284,16 @@
       "rawText": "‘Gran Turismo’s’ Special PS5 Controller Gets a Tech Inspection From its racing stripes to its emergency cutoff graphics, Sony's $85 limited-edition controller is full of neat details. News"
     },
     {
-      "id": "car-and-driver-www-caranddriver-com-news-a74713162-2027-rivian-r2-premium-revealed",
-      "source": "Car and Driver",
-      "sourceUrl": "https://www.caranddriver.com/news/a74713162/2027-rivian-r2-premium-revealed/",
-      "headline": "Rivian R2 Premium Offers Luxe Features in a More Affordable Trim",
-      "author": "",
-      "publishedAt": "2026-12-15T22:21:28+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
-      "imageUrl": "",
-      "excerpt": "The Rivian R2 Premium is a less-powerful, less-expensive sibling to the R2 Performance, but it maintains much of the R2’s original comfort and charm.",
-      "fullTextAvailable": false,
+      "id": "hagerty-media-www-hagerty-com-media-advice-piston-slap-vehicle-titles-the-good-bad-and-ugly",
+      "source": "Hagerty Media",
+      "sourceUrl": "https://www.hagerty.com/media/advice/piston-slap/vehicle-titles-the-good-bad-and-ugly/",
+      "headline": "Vehicle Titles: The Good, Bad, and Ugly",
+      "author": "\n\t\t\t\t\t\tSajeev Mehta\n\t\t\t\t\t",
+      "publishedAt": "2026-12-20T14:00:00+00:00",
+      "fetchedAt": "2026-12-20T17:22:04Z",
+      "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Piston-Slap-Titles-43Flush.jpg",
+      "excerpt": "Stefan writes: As a serial car browser on Craigslist and Marketplace, I never fail to get lured in by the cars with prices far below what others are selling for, only for it all to make sense when I see the title status as “Salvage” or “Rebuilt.” Sometimes the listing explains the reason for the [&hellip;]",
+      "fullTextAvailable": true,
       "relatedVehicleIds": [
 
       ],
@@ -1202,21 +1304,22 @@
 
       ],
       "tags": [
-        "News"
+        "Market Analysis",
+        "Long Reads"
       ],
-      "rawText": "Rivian R2 Premium Offers Luxe Features in a More Affordable Trim The Rivian R2 Premium is a less-powerful, less-expensive sibling to the R2 Performance, but it maintains much of the R2’s original comfort and charm. News"
+      "rawText": "Vehicle Titles: The Good, Bad, and Ugly Stefan writes: As a serial car browser on Craigslist and Marketplace, I never fail to get lured in by the cars with prices far below what others are selling for, only for it all to make sense when I see the title status as “Salvage” or “Rebuilt.” Sometimes the listing explains the reason for the [&hellip;] Market Analysis Long Reads"
     },
     {
-      "id": "car-and-driver-www-caranddriver-com-news-a74712140-2027-toyota-gr-corolla-new-green-paint-pricing",
-      "source": "Car and Driver",
-      "sourceUrl": "https://www.caranddriver.com/news/a74712140/2027-toyota-gr-corolla-new-green-paint-pricing/",
-      "headline": "2027 Toyota GR Corolla Adds Sublime Green Paint Color",
-      "author": "",
-      "publishedAt": "2026-12-15T21:43:12+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
-      "imageUrl": "",
-      "excerpt": "One of the hottest hatches around is now available with a bit more flair—and prices have barely risen.",
-      "fullTextAvailable": false,
+      "id": "hagerty-media-www-hagerty-com-media-opinion-klockau-classics-its-electra-boogie-woogie-woogie",
+      "source": "Hagerty Media",
+      "sourceUrl": "https://www.hagerty.com/media/opinion/klockau-classics/its-electra-boogie-woogie-woogie/",
+      "headline": "It’s Electra! Boogie Woogie Woogie",
+      "author": "\n\t\t\t\t\t\tThomas Klockau\n\t\t\t\t\t",
+      "publishedAt": "2026-12-20T02:00:00+00:00",
+      "fetchedAt": "2026-12-20T17:22:04Z",
+      "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Klockau-225-Limited-43-1.jpg",
+      "excerpt": "My friend Jayson saw today&#8217;s featured example of mid-century ’60s luxury at the very same event that hosted the Daffodil Yellow 1967 Imperial I wrote up a while back: the Park Cities show in Burleson Park, Texas. And what a Buick it is! As had been the case since its 1959 introduction, when it replaced [&hellip;]",
+      "fullTextAvailable": true,
       "relatedVehicleIds": [
 
       ],
@@ -1227,9 +1330,10 @@
 
       ],
       "tags": [
-        "News"
+        "Market Analysis",
+        "Long Reads"
       ],
-      "rawText": "2027 Toyota GR Corolla Adds Sublime Green Paint Color One of the hottest hatches around is now available with a bit more flair—and prices have barely risen. News"
+      "rawText": "It’s Electra! Boogie Woogie Woogie My friend Jayson saw today&#8217;s featured example of mid-century ’60s luxury at the very same event that hosted the Daffodil Yellow 1967 Imperial I wrote up a while back: the Park Cities show in Burleson Park, Texas. And what a Buick it is! As had been the case since its 1959 introduction, when it replaced [&hellip;] Market Analysis Long Reads"
     },
     {
       "id": "hagerty-media-www-hagerty-com-media-market-trends-hagerty-insider-the-mercedes-benz-slr-mclaren-market-might-f",
@@ -1238,7 +1342,7 @@
       "headline": "The Mercedes-Benz SLR McLaren Market Might Finally Be Waking Up",
       "author": "\n\t\t\t\t\t\tBrandan Gillogly\n\t\t\t\t\t",
       "publishedAt": "2026-12-19T17:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/DSC_2413-scaled-copy-2026-11-30-04j-bac0f63503b299e472b52b643152e27c.jpg",
       "excerpt": "Just like it did with the 300 SLR in 1955, Mercedes-Benz flexed its cutting-edge racing technology when it released the Mercedes-Benz SLR McLaren in 2003. Featuring a hand-built 5.4-liter supercharged V-8 producing 626 hp, a carbon-fiber monocoque chassis, carbon-ceramic brakes, and driver-selectable active aerodynamics, it was an outrageous way to tout the ",
       "fullTextAvailable": true,
@@ -1264,7 +1368,7 @@
       "headline": "This M3 GTR Reimagination Could Set a High Bar for BMW Tributes",
       "author": "\n\t\t\t\t\t\tNik Berg\n\t\t\t\t\t",
       "publishedAt": "2026-12-18T20:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Petroyle-P3R-Teaser_Hero_V1.jpg",
       "excerpt": "One of BMW&#8217;s most successful American Le Mans Series race cars is being recreated for the road by British specialist Petroyle. The E46 M3 GTR won seven out of ten races in the 2001 series, giving Jörg Müller the drivers&#8217; championship and BMW the manufacturers&#8217; title. ALMS rules required BMW to build ten roadgoing versions, [&hellip;]",
       "fullTextAvailable": true,
@@ -1290,7 +1394,7 @@
       "headline": "Stanley Chavik Built the Kind of Car He’d Only Seen in Museums",
       "author": "\n\t\t\t\t\t\tBrandan Gillogly\n\t\t\t\t\t",
       "publishedAt": "2026-12-18T19:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Stanley-Chavik-1932-Ford-roadster-passenger-side-sunset-scaled.jpg",
       "excerpt": "Stanley and Daisy Chavik have been running Hot Rod Chavik USA in Orange, California, since 2017. Stanley started the hot rod fabrication shop in the Czech Republic in 2003. We featured the couple, their shop, and their son, Stanley Jr., in a 2022 article in Hagerty Drivers Club. It mentioned an Ardun-powered ’32 roadster under [&hellip;]",
       "fullTextAvailable": true,
@@ -1316,7 +1420,7 @@
       "headline": "The Collector Car Youth Movement Is Here",
       "author": "\n\t\t\t\t\t\tMcKeel Hagerty\n\t\t\t\t\t",
       "publishedAt": "2026-12-18T18:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/YIR-Mckeel-Miata-Lede.jpg",
       "excerpt": "The end of the year is a good time to take stock and ask ourselves, “How is the hobby we love so much doing as we wind down 2026?” My short answer is, “Very well, indeed, thank you very much.” Anecdotally, it seems like every other movie, TV show, and commercial includes vintage cars and [&hellip;]",
       "fullTextAvailable": true,
@@ -1342,7 +1446,7 @@
       "headline": "Is This ’78 Mustang II the King Cobra of Mustache Muscle?",
       "author": "\n\t\t\t\t\t\tSajeev Mehta\n\t\t\t\t\t",
       "publishedAt": "2026-12-18T17:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/srxwRdReqeqvq6u2nDjGdA-scaled.avif",
       "excerpt": "To put it mildly, people have a love-hate relationship with Ford&#8217;s second-generation Mustang. The feelings come from both the car itself and the turbulent time period that gave rise to its production. While horsepower certainly tanked, the 1974-78 Mustang II sported disc brakes, rack-and-pinion steering, and a fantastic front suspension design. Sales s",
       "fullTextAvailable": true,
@@ -1368,7 +1472,7 @@
       "headline": "Dear Don: Which Chevy Went to the Levee?",
       "author": "\n\t\t\t\t\t\tSajeev Mehta\n\t\t\t\t\t",
       "publishedAt": "2026-12-18T16:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/American-Pie-Cover-Don-McClean-GettyImages-1168217914.jpg",
       "excerpt": "It seems almost everyone of a certain age knows the song American Pie by Don McLean. We remember singing it as kids, or being amazed that it was one of the only oldies on the radio that was more than two minutes and thirty seconds, or the first time we tried to figure out all [&hellip;]",
       "fullTextAvailable": true,
@@ -1394,7 +1498,7 @@
       "headline": "Audi Is Brewing a Scout-Based Off-Roader to Rival the G-Wagen",
       "author": "\n\t\t\t\t\t\tRonan Glon\n\t\t\t\t\t",
       "publishedAt": "2026-12-18T15:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Scout-Traveler-Exterior-MJR-Crop-Audi_VWGroup.jpg",
       "excerpt": "We first heard rumors detailing a Scout-based Audi over a year ago, and this time, it&#8217;s official. The company sketched the outline of a model described as rugged, with authentic off-road capability and Scout-developed underpinnings. Pictures aren&#8217;t available yet, but it sounds to us like Audi wants to lure buyers away from the Mercedes-Benz G-Cla",
       "fullTextAvailable": true,
@@ -1420,7 +1524,7 @@
       "headline": "Hagerty’s Can’t-Miss Stories of 2026",
       "author": "\n\t\t\t\t\t\tLarry Webster\n\t\t\t\t\t",
       "publishedAt": "2026-12-18T13:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/NSD-208-43Flush-V2-YIR.jpg",
       "excerpt": "My toughest job each year is picking my favorites from Hagerty Media over the previous 12 months, because between our YouTube channel, magazine, social feeds, and media website, there’s a lot to choose from. Hopefully you’ve got some upcoming downtime during the holiday season to discover, or revisit, some of our best work. Here, in [&hellip;]",
       "fullTextAvailable": true,
@@ -1446,7 +1550,7 @@
       "headline": "6 Ways to Organize Your Winter Project Like a Pro",
       "author": "\n\t\t\t\t\t\tKyle Smith\n\t\t\t\t\t",
       "publishedAt": "2026-12-17T23:02:03+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2025/04/IMG_1642-scaled.jpg",
       "excerpt": "Today was the first time my driveway was covered in snow as I left for the office, which officially means the winter project season is in full swing. For me that means a handful of projects are starting, and whether you are doing the same or just have a one task to tackle this season, [&hellip;]",
       "fullTextAvailable": true,
@@ -1472,7 +1576,7 @@
       "headline": "Monthly Market Report: November 2026",
       "author": "\n\t\t\t\t\t\tHagerty\n\t\t\t\t\t",
       "publishedAt": "2026-12-17T20:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/BAZurich-Auction-59.webp",
       "excerpt": "Welcome to our monthly market report, where we sum up the previous month’s activity in the collector car market with charts and key talking points using the data we gather every day. Key Takeaways",
       "fullTextAvailable": true,
@@ -1498,7 +1602,7 @@
       "headline": "Why I Ditched Primitive Fuel Injection and Never Looked Back: Part 1",
       "author": "\n\t\t\t\t\t\tBenjamin Hunting\n\t\t\t\t\t",
       "publishedAt": "2026-12-17T19:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/1976-Datsun-280Z-EFI-jetronic-lede-e1797474971330.jpg",
       "excerpt": "There’s an irony inherent in certain types of classic car repairs. All too often, it’s possible to dump resources into fixing one specific issue, only to reveal a fresh setback that had been completely obscured by the now-vanquished problem. It’s a little like carefully removing the carpet from the floor of your house and finding [&hellip;]",
       "fullTextAvailable": true,
@@ -1524,7 +1628,7 @@
       "headline": "The Bizzarrini 5300 Aperta Lusso Giugiaro Always Dreamed of Is Real—and Spectacular",
       "author": "\n\t\t\t\t\t\tRonan Glon\n\t\t\t\t\t",
       "publishedAt": "2026-12-17T18:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/rg-bizzarrini-5300-aperta-lede-v1.jpg",
       "excerpt": "In true Italian fashion, the Bizzarrini 5300 Aperta Lusso project began over a meal. Several years ago, company representatives were at a dinner with respected designer Giorgetto Giugiaro and a group of Japanese clients. Giugiaro doesn&#8217;t speak English very well, so he tuned out of the conversation and started sketching a car on a napkin. [&hellip;]",
       "fullTextAvailable": true,
@@ -1550,7 +1654,7 @@
       "headline": "BMW Debuting the New M3 at a Tech Show Only Makes Sense",
       "author": "\n\t\t\t\t\t\tGrace Jarvis\n\t\t\t\t\t",
       "publishedAt": "2026-12-17T17:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/BMW-Roundel-Graphics-lede-v2-web.jpg",
       "excerpt": "The world premiere of a significant and highly controversial BMW is just around the corner. On Wednesday, January 6, at 7:15 a.m. PST, BMW will debut the electric M3 in Las Vegas at the annual Consumer Electronics Show (CES). We&#8217;ve known this car is coming, and we already know a lot about it: In April [&hellip;]",
       "fullTextAvailable": true,
@@ -1576,7 +1680,7 @@
       "headline": "Italian Style Meets American Power at the Petersen Museum",
       "author": "\n\t\t\t\t\t\tBrandan Gillogly\n\t\t\t\t\t",
       "publishedAt": "2026-12-17T16:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Petersen-Transatlantic-Lines-Lead-scaled.jpg",
       "excerpt": "As much as we hate to resort to automotive stereotypes, 1950s Italian cars have a reputation for pairing sporty styling with finicky, high-revving powertrains. American cars of the era, conversely, were known for their simple and robust pushrod engines. With a few exceptions, they were not known for being low-slung and sleek.   The Petersen [&hellip;]",
       "fullTextAvailable": true,
@@ -1602,7 +1706,7 @@
       "headline": "Old Guard Meets New: The 10 Biggest Auction Sales of 2026",
       "author": "\n\t\t\t\t\t\tAndrew Newton\n\t\t\t\t\t",
       "publishedAt": "2026-12-17T14:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/top10-auction-sales-2026_black-collage-5-hero-mystery-v5_2576x1932-scaled.jpg",
       "excerpt": "More than 90,000 collector cars, trucks, and motorcycles changed hands via auction in 2026. The biggest stories have come from the supercar segment, however, as many modern Lamborghinis, Porsches, and especially Ferraris sold for prices this year that would have seemed fantastical in 2025. Indeed, many of the most expensive cars sold publicly in the [&hellip",
       "fullTextAvailable": true,
@@ -1628,7 +1732,7 @@
       "headline": "Boring Begone: Our Most Anticipated Cars of 2027",
       "author": "\n\t\t\t\t\t\tNathan Petroelje\n\t\t\t\t\t",
       "publishedAt": "2026-12-16T21:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/skyline_v3_focus_lines.jpg",
       "excerpt": "Don&#8217;t look now, but we&#8217;re somehow in the final stretch of 2026. Yikes. Hope you&#8217;ve got the gifts scooped and the baking plans laid out. Looking to the year ahead, our gearhead brains can&#8217;t help but anticipate new models slated to arrive in 2027. Whether it&#8217;s something with battery propulsion, a combination of batteries and [&hel",
       "fullTextAvailable": true,
@@ -1654,7 +1758,7 @@
       "headline": "We Cruise LA’s Skyline in Hoonigan’s RWB Porsche 911",
       "author": "\n\t\t\t\t\t\tAlex Sobran\n\t\t\t\t\t",
       "publishedAt": "2026-12-16T21:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/RWB-FIN.jpg",
       "excerpt": "You don’t need to know the story behind the man or the brand to form a strong opinion on Akira Nakai’s RAUH-Welt Begriff (loosely translated from German to mean “Rough World Concept,” known by most as simply “RWB”) Porsche builds. One look at these extra-wide 911s provides plenty of fodder for love or hate; they [&hellip;]",
       "fullTextAvailable": true,
@@ -1680,7 +1784,7 @@
       "headline": "2026: The Year the Collector-Car Market Split",
       "author": "\n\t\t\t\t\t\tAndrew Newton\n\t\t\t\t\t",
       "publishedAt": "2026-12-16T18:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Bugatti-Veyron-split-market-arrows-v1.jpg",
       "excerpt": "Hagerty&#8217;s car valuation experts descend upon California&#8217;s Monterey Peninsula each August to observe the extravaganza known as Monterey Car Week. We inspect every vehicle offered for sale, are present in every auction room, and (usually over cold pizza) dissect each day’s results late into the evening. Then we fly home and wonder if it all [&helli",
       "fullTextAvailable": true,
@@ -1706,7 +1810,7 @@
       "headline": "A Dead Engine and an Inconclusive Autopsy",
       "author": "\n\t\t\t\t\t\tKyle Smith\n\t\t\t\t\t",
       "publishedAt": "2026-12-16T17:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/MS-600R-engine-teardown-top.jpg",
       "excerpt": "It&#8217;s been almost exactly three years since I brought home this 1988 Honda XR600R, and one year since I shoved it into a corner to be covered in grinding dust. The bike was an impulse purchase that, thanks to a few friends, became a big project. We decided that in two years I would rebuild [&hellip;]",
       "fullTextAvailable": true,
@@ -1732,7 +1836,7 @@
       "headline": "What a Long, Strange Trip It’s Been for These Mazdas",
       "author": "\n\t\t\t\t\t\tNorman Garrett\n\t\t\t\t\t",
       "publishedAt": "2026-12-16T16:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Grateful-Dead-IMG_7317.jpg",
       "excerpt": "I don’t drink enough to enjoy fishing in a lake, and I’m not patient enough to wait hours in a tree for a deer to stroll by, but boy, do I love hunting for old cars as I drive around. I’m a lesser caliber than our esteemed Tom Cotter, The Barn Find Hunter, but my [&hellip;]",
       "fullTextAvailable": true,
@@ -1758,7 +1862,7 @@
       "headline": "2027 Toyota GR Corolla Takes a Camry-ish Color and Makes It Cool",
       "author": "\n\t\t\t\t\t\tRonan Glon\n\t\t\t\t\t",
       "publishedAt": "2026-12-16T15:13:51+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/2027_Toyota_GRMN-Corolla_HERO_IMAGE_crop.jpg",
       "excerpt": "Toyota has made numerous updates to the GR Corolla since the model went on sale for the 2023 model year, and it isn&#8217;t slowing down anytime soon. The 2027 Toyota GR Corolla will soon land on dealer lots, and it will offer a new exterior color as well as more standard connectivity features. It won&#8217;t [&hellip;]",
       "fullTextAvailable": true,
@@ -1784,7 +1888,7 @@
       "headline": "Vellum Venom: RIP Paul Bracq, Car Designer",
       "author": "\n\t\t\t\t\t\tSajeev Mehta\n\t\t\t\t\t",
       "publishedAt": "2026-12-16T14:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/VV-Bracq-V2.jpg",
       "excerpt": "Car designers are a dedicated bunch, but they are not created equal. It&#8217;s admirable to design a vehicle that meets the requirements of its parent company, and to do so with style and grace. Many folks have this gift. But it&#8217;s a whole &#8216;nother ball of wax to treat your works like members of the [&hellip;]",
       "fullTextAvailable": true,
@@ -1810,7 +1914,7 @@
       "headline": "Alpine Armoring Condor T Is a Pickup Truck for Apprehensive Oligarchs",
       "author": "\n\t\t\t\t\t\tNik Berg\n\t\t\t\t\t",
       "publishedAt": "2026-12-16T13:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/11.-Alpine-Armoring-Condor-t-Road-scaled.jpg",
       "excerpt": "Calling all crypto bros, dictators, digital or otherwise: Now that the Tesla Cybertruck is no more, there&#8217;s a new vehicle to protect your most important asset: you. It&#8217;s called the Condor T and comes from Virginia&#8217;s Alpine Armoring. Given the company&#8217;s location, you may not be surprised to learn that it has been building armored [&hel",
       "fullTextAvailable": true,
@@ -1828,58 +1932,6 @@
         "Long Reads"
       ],
       "rawText": "Alpine Armoring Condor T Is a Pickup Truck for Apprehensive Oligarchs Calling all crypto bros, dictators, digital or otherwise: Now that the Tesla Cybertruck is no more, there&#8217;s a new vehicle to protect your most important asset: you. It&#8217;s called the Condor T and comes from Virginia&#8217;s Alpine Armoring. Given the company&#8217;s location, you may not be surprised to learn that it has been building armored [&hel Market Analysis Long Reads"
-    },
-    {
-      "id": "hagerty-media-www-hagerty-com-media-maintenance-and-tech-6-rustproofing-lessons-for-anyone-who-drives-in-winte",
-      "source": "Hagerty Media",
-      "sourceUrl": "https://www.hagerty.com/media/maintenance-and-tech/6-rustproofing-lessons-for-anyone-who-drives-in-winter/",
-      "headline": "6 Rustproofing Lessons Best Learned the Easy Way",
-      "author": "\n\t\t\t\t\t\tNathan Petroelje\n\t\t\t\t\t",
-      "publishedAt": "2026-12-15T22:30:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
-      "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/GettyImages-Lede-cropped.jpg",
-      "excerpt": "Winter in Northern Michigan is a cruel mistress. She&#8217;s bitter, she beats up the roads something fierce, and when she rolls into town, she pulls out every car geek&#8217;s least favorite sight: The salt trucks. These oxen of oxidation, fitted with plows aplenty and beds full of small rocks waiting to lay waste to our [&hellip;]",
-      "fullTextAvailable": true,
-      "relatedVehicleIds": [
-
-      ],
-      "detectedMakes": [
-
-      ],
-      "detectedModels": [
-
-      ],
-      "tags": [
-        "Market Analysis",
-        "Long Reads"
-      ],
-      "rawText": "6 Rustproofing Lessons Best Learned the Easy Way Winter in Northern Michigan is a cruel mistress. She&#8217;s bitter, she beats up the roads something fierce, and when she rolls into town, she pulls out every car geek&#8217;s least favorite sight: The salt trucks. These oxen of oxidation, fitted with plows aplenty and beds full of small rocks waiting to lay waste to our [&hellip;] Market Analysis Long Reads"
-    },
-    {
-      "id": "hagerty-media-www-hagerty-com-media-design-pininfarinas-design-chief-keeps-a-human-touch-in-an-ai-era",
-      "source": "Hagerty Media",
-      "sourceUrl": "https://www.hagerty.com/media/design/pininfarinas-design-chief-keeps-a-human-touch-in-an-ai-era/",
-      "headline": "Pininfarina’s Design Chief Values a Human Touch in an AI Era",
-      "author": "\n\t\t\t\t\t\tMatteo Licata\n\t\t\t\t\t",
-      "publishedAt": "2026-12-15T20:00:00+00:00",
-      "fetchedAt": "2026-12-19T17:09:12Z",
-      "imageUrl": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Automobili-Pininfarina-Chief-Design-Officer-Dave-Amantea-crop.jpg",
-      "excerpt": "Over the last few years, I’ve had the pleasure of walking through the doors of Pininfarina’s HQ in Cambiano, a few miles southeast of Turin, several times, yet each visit feels just as special as the first. Inaugurated in 1982, the Cambiano site still looks as slick as you’d expect from a company that’s styled [&hellip;]",
-      "fullTextAvailable": true,
-      "relatedVehicleIds": [
-
-      ],
-      "detectedMakes": [
-
-      ],
-      "detectedModels": [
-
-      ],
-      "tags": [
-        "Market Analysis",
-        "Long Reads"
-      ],
-      "rawText": "Pininfarina’s Design Chief Values a Human Touch in an AI Era Over the last few years, I’ve had the pleasure of walking through the doors of Pininfarina’s HQ in Cambiano, a few miles southeast of Turin, several times, yet each visit feels just as special as the first. Inaugurated in 1982, the Cambiano site still looks as slick as you’d expect from a company that’s styled [&hellip;] Market Analysis Long Reads"
     }
   ],
   "statuses": [
@@ -1887,28 +1939,28 @@
       "sourceName": "Motor1",
       "state": "ok",
       "count": 20,
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "url": "https://www.motor1.com/rss/news/all/"
     },
     {
       "sourceName": "Motor1 All Articles",
       "state": "ok",
       "count": 20,
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "url": "https://www.motor1.com/rss/articles/all/"
     },
     {
       "sourceName": "Car and Driver",
       "state": "ok",
       "count": 25,
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "url": "https://www.caranddriver.com/rss/news.xml"
     },
     {
       "sourceName": "Hagerty Media",
       "state": "ok",
       "count": 25,
-      "fetchedAt": "2026-12-19T17:09:12Z",
+      "fetchedAt": "2026-12-20T17:22:04Z",
       "url": "https://www.hagerty.com/media/feed/"
     }
   ]
